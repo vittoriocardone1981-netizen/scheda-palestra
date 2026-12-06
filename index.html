@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e1621">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<title>Scheda palestra</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app"><p class="loading">Caricamento...</p></main>
+
+<section id="timer" class="timer hidden" aria-live="polite">
+  <div class="t-top"><span id="t-label">Recupero</span><button id="t-close" aria-label="Chiudi il timer">✕</button></div>
+  <div id="t-count">00:00</div>
+  <div class="bar"><i id="t-bar"></i></div>
+  <div id="t-next"></div>
+  <div class="t-btns">
+    <button data-t="-15">−15 s</button>
+    <button data-t="+15">+15 s</button>
+    <button data-t="skip">Salta</button>
+  </div>
+</section>
+
+<div id="toast" class="toast hidden" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>

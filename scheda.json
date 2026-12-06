@@ -1,0 +1,96 @@
+{
+  "versione": "v1",
+  "sedute": [
+    {
+      "id": "lun",
+      "giorno": 1,
+      "nome": "Lunedì",
+      "titolo": "Forza gambe e potenza",
+      "nota": "Martedì corsa facile",
+      "sezioni": [
+        {
+          "luogo": "Sala cubo",
+          "blocchi": [
+            { "id": "lun-A1", "nome": "Clean and press", "serie": 4, "rip": "3", "recupero": 15, "nota": "Veloce, carico moderato (circa 60-70% del massimale). Superserie con A2" },
+            { "id": "lun-A2", "nome": "Salti sul cubo", "serie": 4, "rip": "4", "recupero": 90, "corpoLibero": true, "nota": "Scendi a piedi, atterraggio morbido" },
+            { "id": "lun-B", "nome": "Stacco con bilanciere", "serie": 3, "rip": "5", "recupero": 120, "nota": "2 ripetizioni di riserva" }
+          ]
+        },
+        {
+          "luogo": "Zona P (panche, manubri e cavi)",
+          "blocchi": [
+            { "id": "lun-C1", "nome": "Split squat bulgaro con manubri", "serie": 3, "rip": "6", "suffisso": "per gamba", "recupero": 15, "nota": "Superserie con C2, panca piana" },
+            { "id": "lun-C2", "nome": "Chest press con manubri, presa neutra, panca inclinata a 30°", "serie": 3, "rip": "10", "recupero": 90, "nota": "Se la spalla dà fastidio: croci ai cavi" },
+            { "id": "lun-D1", "nome": "Rematore con manubri su panca inclinata (petto appoggiato)", "serie": 3, "rip": "8", "recupero": 15, "nota": "Superserie con D2. Stessa panca del chest press" },
+            { "id": "lun-D2", "nome": "Calf raise su una gamba con manubrio, lento", "serie": 3, "rip": "10", "suffisso": "per gamba", "recupero": 75, "nota": "Appoggio su un disco o un gradino" },
+            { "id": "lun-E1", "nome": "Pallof press ai cavi", "serie": 3, "rip": "10", "suffisso": "per lato", "corpoLibero": true, "recupero": 15, "nota": "Superserie con E2" },
+            { "id": "lun-E2", "nome": "Face pull ai cavi", "serie": 3, "rip": "15", "recupero": 60 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mer",
+      "giorno": 3,
+      "nome": "Mercoledì",
+      "titolo": "Parte alta e potenza senza impatto",
+      "nota": "Giovedì corsa veloce: gambe leggere, niente salti",
+      "sezioni": [
+        {
+          "luogo": "Sala funzionale (battle rope)",
+          "blocchi": [
+            { "id": "mer-A1", "nome": "Battle rope, onde alternate", "serie": 4, "rip": "20", "unita": "sec", "corpoLibero": true, "recupero": 15, "nota": "Solo se la spalla non dà fastidio. Superserie con A2" },
+            { "id": "mer-A2", "nome": "Swing con kettlebell leggero", "serie": 4, "rip": "10", "recupero": 75, "nota": "Potenza dell'anca senza fatica" },
+            { "id": "mer-B", "nome": "Hip thrust con gamba alzata", "serie": 3, "rip": "8", "suffisso": "per gamba", "recupero": 75, "nota": "Carico leggero-moderato" }
+          ]
+        },
+        {
+          "luogo": "Zona M (multipower, lat machine, pulley)",
+          "blocchi": [
+            { "id": "mer-C", "nome": "Military press al multipower, in piedi", "serie": 4, "rip": "5", "recupero": 90, "nota": "2 ripetizioni di riserva" },
+            { "id": "mer-D1", "nome": "Pulldown presa neutra alla lat machine", "serie": 3, "rip": "10", "recupero": 15, "nota": "Da provare con carico leggero. Superserie con D2" },
+            { "id": "mer-D2", "nome": "Rematore al pulley basso, presa neutra", "serie": 3, "rip": "10", "recupero": 75 }
+          ]
+        },
+        {
+          "luogo": "Zona P (panche, manubri e cavi)",
+          "blocchi": [
+            { "id": "mer-E1", "nome": "Pushdown ai cavi con corda", "serie": 3, "rip": "10", "recupero": 15, "nota": "Superserie con E2" },
+            { "id": "mer-E2", "nome": "Curl ai cavi", "serie": 3, "rip": "10", "recupero": 60 },
+            { "id": "mer-F1", "nome": "Dead bug sul tappetino", "serie": 3, "rip": "8", "suffisso": "per lato", "corpoLibero": true, "recupero": 15, "nota": "Superserie con F2" },
+            { "id": "mer-F2", "nome": "Plank laterale", "serie": 3, "rip": "30", "unita": "sec", "suffisso": "per lato", "corpoLibero": true, "recupero": 45, "nota": "Niente sospensioni alla sbarra" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ven",
+      "giorno": 5,
+      "nome": "Venerdì",
+      "titolo": "Full body moderato",
+      "nota": "Sabato corsa",
+      "sezioni": [
+        {
+          "luogo": "Sala cubo",
+          "blocchi": [
+            { "id": "ven-A1", "nome": "Clean and press leggero", "serie": 3, "rip": "3", "recupero": 15, "nota": "Circa 50-60% del massimale. Superserie con A2" },
+            { "id": "ven-A2", "nome": "Step-up sul cubo con manubri", "serie": 3, "rip": "6", "suffisso": "per gamba", "recupero": 90, "nota": "Salita esplosiva, discesa controllata" }
+          ]
+        },
+        {
+          "luogo": "Zona P (panche, manubri e cavi)",
+          "blocchi": [
+            { "id": "ven-B1", "nome": "Rematore con manubrio a un braccio, appoggio sulla panca", "serie": 3, "rip": "10", "suffisso": "per lato", "recupero": 15, "nota": "Superserie con B2" },
+            { "id": "ven-B2", "nome": "Piegamenti con presa neutra sulle maniglie", "serie": 3, "rip": "8-12", "corpoLibero": true, "recupero": 75, "nota": "Se la spalla dà fastidio: croci ai cavi" },
+            { "id": "ven-C1", "nome": "Alzate laterali con manubri", "serie": 3, "rip": "12", "recupero": 15, "nota": "Superserie con C2" },
+            { "id": "ven-C2", "nome": "Curl a martello", "serie": 3, "rip": "10", "recupero": 60 },
+            { "id": "ven-D1", "nome": "Estensioni per i tricipiti sopra la testa con manubrio", "serie": 3, "rip": "12", "recupero": 15, "nota": "Superserie con D2" },
+            { "id": "ven-D2", "nome": "Calf raise su una gamba con manubrio", "serie": 3, "rip": "12", "suffisso": "per gamba", "recupero": 60 },
+            { "id": "ven-E1", "nome": "Pallof press ai cavi", "serie": 3, "rip": "10", "suffisso": "per lato", "corpoLibero": true, "recupero": 15, "nota": "Superserie con E2" },
+            { "id": "ven-E2", "nome": "Russian twist con manubrio", "serie": 3, "rip": "12", "suffisso": "per lato", "recupero": 60 }
+          ]
+        }
+      ]
+    }
+  ]
+}
